@@ -1,0 +1,27 @@
+<main class="container">
+
+    <h1>Calculadora</h1>
+
+    <input type="number" [(ngModel)]="num1">
+
+    <input type="number" [(ngModel)]="num2">
+
+    <div class="buttons">
+        <app-calculator-button text="+" (buttonClicked)="sumar()">
+        </app-calculator-button>
+
+        <app-calculator-button text="-" (buttonClicked)="restar()">
+        </app-calculator-button>
+
+        <app-calculator-button text="*" (buttonClicked)="multiplicar()">
+        </app-calculator-button>
+
+        <app-calculator-button text="/" (buttonClicked)="dividir()">
+        </app-calculator-button>
+    </div>
+
+    <app-calculator-result [result]="resultado"></app-calculator-result>
+
+    <p>{{ mensaje }}</p>
+
+</main>
